@@ -22,7 +22,7 @@ Módulo interactivo para el espacio público en el que dos transeúntes redibuja
 | Nombre | GitHub | Rol |
 |:---|:---|:---|
 | Josefa Navas | josefanavas-sketch | Investigación y gráfica |
-| Fernando Bazaes | usuario-github | Código y electrónica |
+| Fernando Bazaes | fernandobzs | Código y electrónica |
 | Javiera Ortega | javieraortega-desing | Prototipo y construccion|
 | Maura García | usuario-github | Prototipo  y construccion |
 
